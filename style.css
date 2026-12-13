@@ -1,6 +1,146 @@
-body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: #1d2433; max-width: 680px; margin: 48px auto; padding: 0 20px; }
-h1 { font-size: 28px; margin-bottom: 4px; }
-h2 { font-size: 19px; margin-top: 32px; }
-a { color: #1f4e8c; }
-.muted { color: #667085; }
-footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e4e7ec; font-size: 14px; color: #667085; }
+/* Little Miami Labs site styles. Colors, type and shapes follow the brand rules. */
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/IBMPlexSans-Regular.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; font-style: italic; font-display: swap; src: url("/fonts/IBMPlexSans-Italic.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/IBMPlexSans-Medium.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/IBMPlexSans-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/IBMPlexMono-Regular.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/IBMPlexMono-Medium.woff2") format("woff2"); }
+
+:root {
+  --font: "IBM Plex Sans", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --ink: #1C2321;
+  --muted: #5B6460;
+  --line: #DDD8CC;
+  --line-strong: #D5CFC1;
+  --paper: #F6F3EC;
+  --surface: #FFFFFF;
+  --green: #22533F;
+  --green-dark: #1A4232;
+  --green-tint: #E5EDE8;
+  --ochre: #D69A33;
+  --ochre-text: #855712;
+  --ochre-tint: #F7EBD3;
+  --brick: #A23B2A;
+  --brick-tint: #F6E3DE;
+  --radius: 6px;
+  --radius-small: 4px;
+}
+
+/* Page */
+html { background: var(--paper); -webkit-text-size-adjust: 100%; }
+body {
+  font: 16px/1.65 var(--font);
+  color: var(--ink);
+  background: var(--paper);
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 24px 48px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-kerning: normal;
+}
+
+/* Header */
+.site-header { display: flex; align-items: center; padding: 20px 0 16px; margin-bottom: 40px; border-bottom: 1px solid var(--line); }
+.site-brand { display: inline-flex; flex: none; align-items: center; gap: 10px; white-space: nowrap; color: var(--ink); font-size: 16px; font-weight: 600; text-decoration: none; }
+.site-brand:hover { color: var(--ink); text-decoration: none; }
+.site-brand img { display: block; width: 28px; height: 28px; }
+
+/* Type */
+h1, h2, h3 { color: var(--ink); font-weight: 600; text-wrap: balance; }
+h1 { font-size: 28px; line-height: 1.25; letter-spacing: -0.01em; margin: 0 0 12px; }
+h2 { font-size: 19px; line-height: 1.35; margin: 40px 0 8px; }
+h3 { font-size: 16px; line-height: 1.4; margin: 24px 0 6px; }
+p { margin: 0 0 14px; }
+ul, ol { margin: 0 0 14px; padding-left: 22px; }
+li { margin-bottom: 6px; }
+li::marker { color: var(--muted); }
+strong { font-weight: 600; }
+.muted { color: var(--muted); }
+.lede { font-size: 18px; line-height: 1.55; }
+.sub { font-size: 14px; margin-top: 6px; }
+
+a { color: var(--green); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgba(34, 83, 63, 0.45); }
+a:hover { color: var(--green-dark); text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 2px; }
+
+code, kbd, samp { font-family: var(--mono); font-size: 0.875em; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-small); padding: 1px 5px; }
+pre { font-family: var(--mono); font-size: 14px; line-height: 1.55; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; overflow-x: auto; }
+pre code { border: 0; padding: 0; background: none; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+
+/* Buy button: green primary. Pages mark their store links with .cta */
+.cta { display: inline-block; background: var(--green); color: #fff; font-weight: 600; font-size: 15px; line-height: 1.3; padding: 11px 20px; margin: 6px 0 2px; border-radius: var(--radius); text-decoration: none; }
+.cta:hover { background: var(--green-dark); color: #fff; }
+.cta:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.cta-small { font-size: 14px; padding: 7px 14px; margin: 0; }
+
+/* Tags */
+.tag { display: inline-block; font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--green); background: var(--green-tint); border-radius: var(--radius-small); padding: 2px 8px; white-space: nowrap; }
+
+/* Figures and screenshots: a white frame with a 1px border, like the store images */
+figure { margin: 28px 0; }
+figure img, figure video { display: block; width: 100%; height: auto; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius) }
+figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
+
+/* Tables */
+table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 8px 0 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); border-spacing: 0; overflow: hidden; }
+th, td { padding: 9px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+th { font-weight: 600; background: var(--paper); }
+.yes { color: var(--green); font-weight: 600; }
+
+/* Questions */
+details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+details:first-of-type { border-top: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+summary::marker { color: var(--muted); }
+details p { margin: 8px 0 0; }
+
+/* Callout box */
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin: 24px 0; }
+.box h3 { margin-top: 0; }
+.box ol, .box ul { margin-bottom: 0; }
+
+/* Product page details */
+.product-page th:not(:first-child), .product-page td:not(:first-child) { text-align: center; width: 110px; }
+ol.steps li { margin-bottom: 8px; }
+
+/* Home page product list */
+.intro { margin-bottom: 8px; }
+.product-list { list-style: none; padding: 0; margin: 8px 0 0; border-top: 1px solid var(--line); }
+.product { display: grid; grid-template-columns: 40px 1fr auto; column-gap: 16px; align-items: start; padding: 20px 0; margin: 0; border-bottom: 1px solid var(--line); }
+.product-icon { display: block; width: 40px; height: 40px; }
+.product-name { font-size: 16px; margin: 0 0 2px; line-height: 1.4; }
+.product-name a { color: var(--ink); text-decoration: none; }
+.product-name a:hover { color: var(--green); text-decoration: underline; }
+.product-text p { margin: 0; color: var(--ink); font-size: 15px; }
+.product-text .product-links { margin-top: 4px; font-size: 14px; }
+.product-links a { color: var(--muted); text-decoration-color: rgba(91, 100, 96, 0.45); }
+.product-links a:hover { color: var(--green); }
+.product-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; text-align: right; padding-top: 1px; }
+.price { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.price .num { font-family: var(--mono); color: var(--ink); }
+.plain-list { padding-left: 20px; }
+
+/* Footer */
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+footer a { color: var(--muted); text-decoration-color: rgba(91, 100, 96, 0.45); }
+footer a:hover { color: var(--green); }
+
+/* Phones */
+@media (max-width: 560px) {
+  body { font-size: 15.5px; padding: 0 18px 40px; }
+  .site-header { padding: 16px 0 12px; margin-bottom: 28px; }
+  h1 { font-size: 24px; }
+  h2 { font-size: 18px; margin-top: 32px; }
+  .lede { font-size: 17px; }
+  figure { margin: 22px 0; }
+  table { font-size: 14px; }
+  th, td { padding: 8px 8px; }
+  .product-page th:not(:first-child), .product-page td:not(:first-child) { width: 56px; }
+  .product { grid-template-columns: 40px 1fr; row-gap: 12px; }
+  .product-meta { grid-column: 2; flex-direction: row; align-items: center; justify-content: space-between; text-align: left; padding-top: 0; }
+  .box { padding: 14px 16px; }
+}

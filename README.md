@@ -9,6 +9,10 @@ The public website for Little Miami Labs: a plain home page and one privacy poli
 - `sitemap.xml` and `robots.txt`: help search engines find the pages.
 - `clientcloak/privacy/index.html`: ClientCloak's privacy policy, served at https://littlemiamilabs.com/clientcloak/privacy/
 - `final-pass/privacy/index.html` and `reqlist/privacy/index.html`: the same for Final Pass and Reqlist.
+- `style.css`: the one stylesheet, in the Little Miami Labs brand (IBM Plex type, paper background, river green links and buttons). Every page starts with the same `site-header` line.
+- `fonts/`: IBM Plex Sans and Mono (woff2) with their license, `OFL.txt`.
+- `img/`: the company mark and lockup, and `img/icons/<product>.svg` for the home page list.
+- `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`: browser and phone icons, linked from every page.
 - `CNAME`: tells GitHub Pages to serve this site at littlemiamilabs.com.
 
 To add another product's policy, copy `clientcloak/privacy/index.html` into a new `<product>/privacy/` folder, change the text, and add the product to the list in `index.html`.
