@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to share your screen without showing your inbox | Little Miami Labs</title>
+<meta name="description" content="Show one email on a Zoom, Teams or Meet call without the rest of your inbox. Steps for Outlook on the web and Gmail, from free settings to blurring the message list.">
+<link rel="canonical" href="https://littlemiamilabs.com/guides/hide-inbox-screen-share/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to share your screen without showing your inbox">
+<meta property="og:description" content="Show one email on a call without the rest of your Outlook or Gmail inbox on screen.">
+<meta property="og:url" content="https://littlemiamilabs.com/guides/hide-inbox-screen-share/">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+<header class="site-header"><a class="site-brand" href="/"><img src="/img/mark.svg" alt="" width="28" height="28"> Little Miami Labs</a></header>
+
+<h1>How to share your screen without showing your inbox</h1>
+<p class="muted">Little Miami Labs · December 2026 · 4 minute read</p>
+
+<p class="lede">You need to show one email on a call. The problem is everything around it: a list of senders, subject lines from other clients, and preview text from messages nobody on the call should read. Here's how to show the one message and nothing else.</p>
+
+<div class="box">
+  <h3>The short version</h3>
+  <ol>
+    <li>Open the email in its own window and share only that window.</li>
+    <li>If you have to show the inbox, turn off preview text first.</li>
+    <li>Search or filter so the list shows only this client.</li>
+    <li>Blur the rest of the list with a browser extension.</li>
+  </ol>
+</div>
+
+<h2>1. Open the email in its own window</h2>
+<p>This is the cleanest fix. Once the message is in a window of its own, you can share that window and the inbox never appears.</p>
+<ul>
+  <li><strong>Outlook on the web:</strong> open the message, click <strong>More actions</strong> (the three dots at the top of the message) and choose <strong>Open in new window</strong>. In newer versions it sits under <strong>View</strong> in that menu.</li>
+  <li><strong>Gmail:</strong> open the message and click <strong>In new window</strong>, the small arrow icon at the top right of the message.</li>
+</ul>
+<p>Then in Zoom, Teams or Meet, share that one window, not your screen or the browser window with the inbox in it.</p>
+
+<h2>2. Turn off preview text</h2>
+<p>If you need to show the inbox itself, for example to find a message together, the line of preview text under each subject is usually the worst part. You can hide it.</p>
+<ul>
+  <li><strong>Outlook on the web:</strong> open <strong>Settings</strong>, then <strong>Mail</strong>, <strong>Layout</strong>, and set message preview text to hidden.</li>
+  <li><strong>Gmail:</strong> click the gear, then <strong>See all settings</strong>. On the <strong>General</strong> tab, set <strong>Snippets</strong> to <strong>No snippets</strong> and click <strong>Save changes</strong> at the bottom.</li>
+</ul>
+<p>Subject lines and sender names still show, so this helps but isn't the whole answer.</p>
+
+<h2>3. Search for the client before you share</h2>
+<p>Type the client's name or email domain into the search box before you start sharing, so the list shows only their messages. Start the share from the search results, not from the inbox.</p>
+<p>Two things still leak: the folder list on the left, with folder names that are often client names, and search suggestions that drop down as you type. Collapse the folder pane, and do the search before you share.</p>
+
+<h2>4. Blur the list, keep the open message</h2>
+<p>Sometimes you have to work in the inbox on the call. For that, blurring is the only way to keep it all on screen and still unreadable.</p>
+<p>Our extension <a href="/clientcloak/">ClientCloak</a> has a switch called <strong>Blur lists, keep the open item</strong>. Turn it on and every message in the list blurs except the one you have open, and the folder list blurs except the folder you're in. Click another message and the clear spot moves to it. It works in Outlook on the web and Gmail, and in other lists like Teams, Slack and CRMs. This switch is in the free version.</p>
+<p>ClientCloak works on web pages in Chrome. The Outlook desktop app isn't a web page, so for that one, open the email in its own window and share only that window.</p>
+
+<h2>Before you share an inbox</h2>
+<ol class="check">
+  <li>Notifications are off, so a new email doesn't pop up on top.</li>
+  <li>The email you need is open in its own window, or the list is searched down to this client.</li>
+  <li>The folder pane is collapsed or blurred.</li>
+  <li>You're sharing one window, not your whole screen.</li>
+</ol>
+
+<h2>More guides</h2>
+<ul class="plain-list">
+  <li><a href="/guides/hide-client-names-screen-share/">How to hide client names when you share your screen</a></li>
+  <li><a href="/guides/stop-notifications-screen-share/">How to stop notifications popping up when you share your screen</a></li>
+  <li><a href="/guides/blur-pdf-screen-share/">How to hide names in a PDF before you share your screen</a></li>
+  <li><a href="/guides/blur-sensitive-info-chrome/">How to blur sensitive information on a web page in Chrome</a></li>
+</ul>
+
+<p class="muted" style="margin-top:32px">Questions or a tip we missed? Email <a href="mailto:hello@littlemiamilabs.com">hello@littlemiamilabs.com</a>.</p>
+
+<footer>Little Miami Labs · <a href="/clientcloak/">ClientCloak</a></footer>
+</body>
+</html>
