@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ClientCloak: Blur client names before you share your screen | Little Miami Labs</title>
-<meta name="description" content="ClientCloak is a Chrome extension that blurs client names, emails and dollar amounts on any web page before you share your screen on Zoom, Teams or Meet.">
+<meta name="description" content="ClientCloak is a Chrome extension that blurs client names, emails and dollar amounts on any web page, in Outlook, Word and PowerPoint on the web, and in PDFs, before you share your screen on Zoom, Teams or Meet.">
 <link rel="canonical" href="https://littlemiamilabs.com/clientcloak/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ClientCloak: share your screen without showing other clients' names">
-<meta property="og:description" content="Type your client names once. ClientCloak blurs them on every web page, along with emails and dollar amounts.">
+<meta property="og:description" content="Type your client names once. ClientCloak blurs them on every web page, in Outlook, Word and PDFs, along with emails and dollar amounts.">
 <meta property="og:url" content="https://littlemiamilabs.com/clientcloak/">
 <meta property="og:image" content="https://littlemiamilabs.com/clientcloak/img/blur-before-after.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +21,7 @@
 <header class="site-header"><a class="site-brand" href="/"><img src="/img/mark.svg" alt="" width="28" height="28"> Little Miami Labs</a></header>
 
 <h1>Share your screen without showing other clients' names</h1>
-<p class="lede">ClientCloak is a Chrome extension that blurs client names, emails, phone numbers and dollar amounts on any web page. Share your CRM, inbox or dashboard on a call without worrying about what's sitting in the sidebar.</p>
+<p class="lede">ClientCloak is a Chrome extension that blurs client names, emails, phone numbers and dollar amounts on any web page, in Outlook, Word and PowerPoint on the web, and in PDFs. Share your CRM, inbox or dashboard on a call without worrying about what's sitting in the sidebar.</p>
 <p><a class="cta" href="https://chromewebstore.google.com/detail/clientcloak-blur-private/mnoloeeahlelbjlokgkgfhhodajdmknj">Add to Chrome, free</a></p>
 <p class="muted sub">Works with Zoom, Teams, Meet and Loom. Nothing leaves your computer.</p>
 
@@ -38,7 +38,10 @@
 </ol>
 
 <figure>
-  <video src="img/demo.mp4" poster="img/demo-poster.png" width="1280" height="800" controls muted playsinline preload="none"></video>
+  <video poster="img/demo-poster.png" width="1280" height="800" controls muted playsinline preload="metadata" aria-label="ClientCloak blurring names, emails and amounts on a sample CRM page">
+    <source src="img/demo.mp4" type="video/mp4">
+    <img src="img/demo-poster.png" width="1280" height="800" alt="A sample CRM page with names, emails and amounts blurred by ClientCloak">
+  </video>
   <figcaption>A 20-second look at ClientCloak on a sample CRM page.</figcaption>
 </figure>
 
@@ -52,6 +55,13 @@
   <figcaption>Draw a box over a chart or a whole panel to blur it in one go.</figcaption>
 </figure>
 
+<h2>Works in your inbox, documents and PDFs</h2>
+<ul>
+  <li><strong>Outlook, Gmail, Teams and Slack on the web.</strong> Turn on <strong>Blur lists, keep the open item</strong> and every message in the list blurs except the one you have open. Click another message and the clear spot moves with you.</li>
+  <li><strong>Word, PowerPoint and Excel on the web.</strong> ClientCloak blurs inside the document too, including text you're typing, without changing a word of it. Chrome asks you once to let it read the document.</li>
+  <li><strong>PDFs.</strong> Chrome's own PDF viewer doesn't let extensions in, so ClientCloak has its own. Choose <strong>Open in ClientCloak's PDF viewer</strong> and the same PDF opens in the same tab, blurred. The file stays on your computer.</li>
+</ul>
+
 <h2>Made for people who share real data on calls</h2>
 <p>Consultants walking a client through a dashboard. Salespeople demoing the live product. Support and success teams working in an admin panel where other accounts show up. Anyone recording a Loom with real data on screen.</p>
 <p>If you've ever closed a tab in a panic because another client's name was in the sidebar, it's for you.</p>
@@ -61,17 +71,21 @@
   <tr><th></th><th>Free</th><th>Pro</th></tr>
   <tr><td>Click anything to blur it</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
   <tr><td>Find and blur email addresses</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+  <tr><td>Blur inbox and chat lists, keep the open item</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+  <tr><td>Blur inside Word, PowerPoint and Excel on the web</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+  <tr><td>ClientCloak's PDF viewer</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
   <tr><td>Shortcut to turn blurring on and off</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
   <tr><td>Your client names list, blurred on every page</td><td></td><td class="yes">Yes</td></tr>
   <tr><td>Phone numbers, dollar amounts and card numbers</td><td></td><td class="yes">Yes</td></tr>
-  <tr><td>Keeps blurring content that loads later</td><td></td><td class="yes">Yes</td></tr>
+  <tr><td>Blur automatically on every page, including content that loads later</td><td></td><td class="yes">Yes</td></tr>
+  <tr><td>Remembers what you clicked to blur on each site</td><td></td><td class="yes">Yes</td></tr>
   <tr><td>Draw a box over charts and images</td><td></td><td class="yes">Yes</td></tr>
   <tr><td>Hide the tab title while blurring is on</td><td></td><td class="yes">Yes</td></tr>
 </table>
 <p>Pro is <strong>$24, paid once</strong>. No subscription. Unlock it from inside the extension.</p>
 
 <h2>Private by design</h2>
-<p>Your client names and settings stay in your browser. ClientCloak never sends page content or browsing history anywhere. The only thing it checks online is whether Pro is unlocked. Read the <a href="/clientcloak/privacy/">privacy policy</a> and the <a href="/terms/">terms of service</a>.</p>
+<p>Your client names and settings stay in your browser. ClientCloak never sends page content, documents, PDFs or browsing history anywhere. The only thing it checks online is whether Pro is unlocked. Read the <a href="/clientcloak/privacy/">privacy policy</a> and the <a href="/terms/">terms of service</a>.</p>
 
 <h2>Questions</h2>
 <details>
@@ -79,8 +93,16 @@
   <p>Yes. ClientCloak blurs the page in Chrome itself, so whatever you share, a tab, a window or your whole screen, shows the blurred version. It works with any meeting or recording app.</p>
 </details>
 <details>
-  <summary>Does it blur things outside Chrome?</summary>
-  <p>No. It works on web pages in Chrome. Desktop apps like Outlook or Excel aren't covered, so share just your Chrome window when you can.</p>
+  <summary>Does it work in Outlook, Word and PowerPoint?</summary>
+  <p>Yes, in the web versions that open in Chrome: Outlook on the web, and Word, PowerPoint and Excel on the web. The desktop apps you install on your computer aren't covered, because ClientCloak works inside Chrome. If you use desktop Outlook, open the same mailbox in Outlook on the web for calls, or share only your Chrome window.</p>
+</details>
+<details>
+  <summary>Can it blur a PDF?</summary>
+  <p>Yes. Open the PDF in Chrome, then choose <strong>Open in ClientCloak's PDF viewer</strong> from ClientCloak's menu. Email addresses are blurred in the free version, and names from your list, phone numbers and amounts with Pro. Scanned PDFs are pictures of pages, so there's no text to find. Use <strong>Draw a box</strong> on those.</p>
+</details>
+<details>
+  <summary>What about Google Docs and Sheets?</summary>
+  <p>Google Docs and Sheets draw their pages as a picture, so ClientCloak can't read the words inside them. Use <strong>Click to blur</strong> or <strong>Draw a box</strong> to cover the parts you need hidden.</p>
 </details>
 <details>
   <summary>Will people on the call see the page flash before it blurs?</summary>
@@ -96,7 +118,7 @@
 </details>
 
 <p style="margin-top:28px"><a class="cta" href="https://chromewebstore.google.com/detail/clientcloak-blur-private/mnoloeeahlelbjlokgkgfhhodajdmknj">Add to Chrome, free</a></p>
-<p class="muted sub">New to this? Read <a href="/guides/hide-client-names-screen-share/">how to hide client names when you share your screen</a>.</p>
+<p class="muted sub">New to this? Read <a href="/guides/hide-client-names-screen-share/">how to hide client names when you share your screen</a>, or <a href="/guides/stop-notifications-screen-share/">how to stop notifications popping up while you share</a>.</p>
 
 <footer>Little Miami Labs · <a href="mailto:hello@littlemiamilabs.com">hello@littlemiamilabs.com</a></footer>
 </body>

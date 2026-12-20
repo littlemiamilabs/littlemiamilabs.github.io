@@ -3,9 +3,9 @@
 The public website for Little Miami Labs: a plain home page and one privacy policy per product.
 
 - `index.html`: home page with the product list.
-- `clientcloak/index.html`: ClientCloak's product page, at /clientcloak/. Its two Add to Chrome buttons point to `STORE_LINK` until the store listing is live.
+- `clientcloak/index.html`: ClientCloak's product page, at /clientcloak/. Its two Add to Chrome buttons point to the Chrome Web Store listing.
 - `clientcloak/img/`: screenshots used on the product page.
-- `guides/hide-client-names-screen-share/index.html`: the how-to article, at /guides/hide-client-names-screen-share/.
+- `guides/<name>/index.html`: how-to articles, one folder each, at /guides/<name>/. Each ends with a More guides list; add new guides to those lists and to `sitemap.xml`.
 - `sitemap.xml` and `robots.txt`: help search engines find the pages.
 - `clientcloak/privacy/index.html`: ClientCloak's privacy policy, served at https://littlemiamilabs.com/clientcloak/privacy/
 - `final-pass/privacy/index.html` and `reqlist/privacy/index.html`: the same for Final Pass and Reqlist.
