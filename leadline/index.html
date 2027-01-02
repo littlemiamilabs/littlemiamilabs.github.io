@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leadline: a simple reorder planner for Shopify | Little Miami Labs</title>
+<meta name="description" content="Leadline is a Shopify app that tells you what to reorder, how many, and from which supplier, based on how fast each item sells and how long your supplier takes. Free for up to 50 items.">
+<link rel="canonical" href="https://littlemiamilabs.com/leadline/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Leadline: know what to reorder before it runs out">
+<meta property="og:description" content="A reorder planner for Shopify. It checks how fast each item sells against your supplier's lead time and builds a draft order for each supplier.">
+<meta property="og:url" content="https://littlemiamilabs.com/leadline/">
+<meta property="og:image" content="https://littlemiamilabs.com/leadline/img/plan.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body class="product-page">
+<header class="site-header"><a class="site-brand" href="/"><img src="/img/mark.svg" alt="" width="28" height="28"> Little Miami Labs</a></header>
+
+<h1>Know what to reorder before it runs out</h1>
+<p class="lede">Leadline is a Shopify app that looks at how fast each item sells, how long your supplier takes to deliver, and what's already on the way. Then it tells you what to order, how many, and from whom.</p>
+<p><a class="cta" href="https://apps.shopify.com/leadline-reorder-planner">Install free on Shopify</a></p>
+<p class="muted sub">Free for up to 50 items. Paid plans start at $12 a month, with a 14-day free trial. It only reads your store and never changes anything.</p>
+
+<figure>
+  <img src="img/plan.png" width="1600" height="900" alt="Leadline's reorder plan showing items to order now, items to order soon, and a draft purchase order for each supplier">
+  <figcaption>The reorder plan: what to order now, what's coming up, and a draft order for each supplier.</figcaption>
+</figure>
+
+<h2>If you used Stocky</h2>
+<p>Shopify shut down Stocky on August 31, 2026. Shopify's own purchase orders are good for tracking what you've ordered, but they don't tell you what to order next. Leadline does that one job: it turns your sales and stock into a reorder list, grouped by supplier, and it reads the purchase orders you already make in Shopify so nothing gets ordered twice.</p>
+
+<h2>How it works</h2>
+<ol class="steps">
+  <li>Install it. Leadline reads your last 60 days of orders and your current stock. That takes about a minute.</li>
+  <li>Set a lead time for each supplier, and a case size if they sell in cases. Leadline groups items by each product's Vendor field, so your suppliers are already there.</li>
+  <li>Open the reorder plan. Each supplier gets a draft order you can download as a spreadsheet or copy as a ready-made email.</li>
+</ol>
+
+<figure>
+  <video poster="img/plan.png" width="1600" height="900" controls muted playsinline preload="metadata" aria-label="A short walk through Leadline's reorder plan, items list and suppliers page">
+    <source src="demo.mp4" type="video/mp4">
+    <img src="img/plan.png" width="1600" height="900" alt="Leadline's reorder plan">
+  </video>
+  <figcaption>A 40-second look at Leadline in a sample store.</figcaption>
+</figure>
+
+<h2>What it counts</h2>
+<ul>
+  <li><strong>How fast each item sells.</strong> Units sold over your sales window, 60 days by default. New items are averaged over the days they've been listed, so a new bestseller isn't mistaken for a slow one.</li>
+  <li><strong>What you have.</strong> The same Available number Shopify shows, across all your locations.</li>
+  <li><strong>What's on the way.</strong> Incoming stock, plus purchase orders you've marked as ordered in Shopify. Drafts aren't counted.</li>
+  <li><strong>Your supplier's lead time and a safety buffer.</strong> When stock plus what's on the way drops below what you'll sell before the next delivery arrives, it's time to order.</li>
+</ul>
+
+<figure>
+  <img src="img/items.png" width="1600" height="900" alt="Leadline's items to order table with stock, sales per day, days left and suggested order quantity for each item" loading="lazy">
+  <figcaption>Every item that needs ordering, worst first, with how many to order.</figcaption>
+</figure>
+
+<figure>
+  <img src="img/suppliers.png" width="1600" height="900" alt="Leadline's suppliers page with a lead time and case size for each supplier" loading="lazy">
+  <figcaption>Lead time and case size for each supplier.</figcaption>
+</figure>
+
+<p>It also flags stock that hasn't sold in 60 days, so you can see where cash is sitting on a shelf.</p>
+
+<h2>Plans</h2>
+<table>
+  <tr><th></th><th>Free</th><th>Starter</th><th>Pro</th></tr>
+  <tr><td>Price</td><td>$0</td><td>$12/mo</td><td>$29/mo</td></tr>
+  <tr><td>Items</td><td>50</td><td>1,000</td><td>No limit</td></tr>
+  <tr><td>Reorder plan and supplier orders</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+  <tr><td>Reads Shopify purchase orders</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+  <tr><td>Spreadsheet and email export</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+</table>
+<p>The free plan covers your 50 best sellers. Starter and Pro come with a 14-day free trial, and are $120 or $290 if you pay for a year. Billing goes through Shopify, so there's nothing extra to sign up for.</p>
+
+<h2>Read only, on purpose</h2>
+<p>Leadline never changes your products, inventory or orders. It reads them, does the math, and shows you the plan. You stay in charge of what actually gets ordered. Read the <a href="https://leadline-reorder.fly.dev/privacy">privacy policy</a> and the <a href="/terms/">terms of service</a>.</p>
+
+<h2>Questions</h2>
+<details>
+  <summary>Does it create purchase orders in Shopify?</summary>
+  <p>No. It reads the purchase orders you make in Shopify and counts them, but it doesn't create or change them. It gives you a draft for each supplier as a spreadsheet or an email, and you place the order however you normally do.</p>
+</details>
+<details>
+  <summary>Does it handle receiving or barcode labels?</summary>
+  <p>No. Leadline is only the planning part: what to order and how many. Shopify's own purchase orders handle receiving.</p>
+</details>
+<details>
+  <summary>Where does it get my suppliers from?</summary>
+  <p>From each product's Vendor field. Products with no vendor are grouped together under No vendor, so you can still see them.</p>
+</details>
+<details>
+  <summary>What if an item was out of stock for part of the time?</summary>
+  <p>Its selling rate will read lower than its real demand, because it couldn't sell while it was out. Leadline tells you this, and those items are worth checking by eye.</p>
+</details>
+<details>
+  <summary>Does it work with more than one location?</summary>
+  <p>Yes. It adds up stock across your locations and plans for the store as a whole.</p>
+</details>
+<details>
+  <summary>How do I cancel?</summary>
+  <p>Uninstall it from your Shopify admin. Paid plans stop billing when you uninstall.</p>
+</details>
+
+<p style="margin-top:28px"><a class="cta" href="https://apps.shopify.com/leadline-reorder-planner">Install free on Shopify</a></p>
+<p class="muted sub">Questions or something it gets wrong for your store? Write to <a href="mailto:hello@littlemiamilabs.com">hello@littlemiamilabs.com</a>.</p>
+
+<footer>Little Miami Labs · <a href="mailto:hello@littlemiamilabs.com">hello@littlemiamilabs.com</a></footer>
+</body>
+</html>
